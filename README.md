@@ -31,7 +31,7 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 
 ## Deploy on Cloudflare Workers
 
-`npm run cf:build` builds the app with OpenNext and `npm run cf:deploy` publishes it as the Worker `crm-kq` (see `wrangler.jsonc`). Cloudflare does both on every push to the branch set in the Worker (today `feat/cloudflare`, on its test address).
+`npm run cf:build` builds the app with OpenNext and `npm run cf:deploy` publishes it as the Worker `crm-kq` (see `wrangler.jsonc`). Cloudflare does both on every push to the branch set in the Worker (`main`, live on https://crmkq.mathyusolutions.com).
 
 ## Deploy on Vercel
 
