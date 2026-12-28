@@ -9,6 +9,12 @@ const nextConfig: NextConfig = {
         source: "/:path*",
         headers: [{ key: "Strict-Transport-Security", value: "max-age=63072000" }],
       },
+      // The test address stays out of search engines.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: ".*\\.workers\\.dev" }],
+        headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+      },
     ];
   },
 };
